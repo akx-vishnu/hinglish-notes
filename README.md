@@ -1,5 +1,7 @@
 # Hinglish Meeting Notes
 
+![hinglish-notes running at https://hinglish-notes-akshaj.vercel.app](docs/screenshot.png)
+
 Paste a sprint call in English, Hindi or Hinglish and get action items with owners and due dates, decisions, and topics, as Markdown. It runs fully in the browser: no upload, no account, no API key.
 
 **Live:** https://hinglish-notes-akshaj.vercel.app

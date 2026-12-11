@@ -27,5 +27,18 @@
     "typescript": "~7.0.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
-  }
+  },
+  "description": "Action items, owners and decisions from Hinglish meeting transcripts.",
+  "homepage": "https://hinglish-notes-akshaj.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akx-vishnu/hinglish-notes.git"
+  },
+  "keywords": [
+    "meeting-notes",
+    "hinglish",
+    "nlp",
+    "react"
+  ],
+  "license": "MIT"
 }
