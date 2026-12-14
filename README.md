@@ -56,4 +56,6 @@ This is a rule engine, not a language model. It is good at explicit commitments 
 
 ## Built by
 
-Akshaj V Nair · [akshajvnair-dev.vercel.app](https://akshajvnair-dev.vercel.app)
+[Akshaj V Nair](https://akshajvnair.vercel.app)
+
+[![GitHub: akx-vishnu](https://img.shields.io/badge/GitHub-akx--vishnu-181717?logo=github)](https://github.com/akx-vishnu)
